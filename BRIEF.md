@@ -11,12 +11,13 @@
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 # BRIEF — Baseline Rights, Intent, & Explanation File
-**Spec Version:** BRIEF-1.0  
 **Project:** AppsByClaude  
+**Source Revision:** [`5504d1ffd29d`](https://github.com/Nostalgintosh/AppsByClaude/tree/5504d1ffd29d74be129b8931fb8f6966b6ee5b2f)  
+**Version (TimecardApp package):** [`0.0.1`](https://github.com/Nostalgintosh/AppsByClaude/blob/5504d1ffd29d74be129b8931fb8f6966b6ee5b2f/Timecard_App_2-0/package.json#L3)  
 **Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
-**Governing Legal Text:** See `/licenses/` directory
+**Governing Legal Text:** [Repository notice](https://github.com/Nostalgintosh/AppsByClaude/blob/5504d1ffd29d74be129b8931fb8f6966b6ee5b2f/LICENSE) | [MIT](https://github.com/Nostalgintosh/AppsByClaude/blob/5504d1ffd29d74be129b8931fb8f6966b6ee5b2f/licenses/MIT.txt) | [Apache-2.0](https://github.com/Nostalgintosh/AppsByClaude/blob/5504d1ffd29d74be129b8931fb8f6966b6ee5b2f/licenses/APACHE-2.0.txt) | [GPL-3.0-only](https://github.com/Nostalgintosh/AppsByClaude/blob/5504d1ffd29d74be129b8931fb8f6966b6ee5b2f/licenses/GPL-3.0.txt)
 
 ---
 
