@@ -1,3 +1,11 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./licenses/brief-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./licenses/brief-logo.svg">
+    <img alt="BRIEF — Baseline Rights, Intent, and Explanation File" src="./licenses/brief-logo.svg" width="320">
+  </picture>
+</p>
+
 > **SOURCE CODE DISCLOSURE NOTICE:**
 > - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
@@ -5,6 +13,7 @@
 # BRIEF — Baseline Rights, Intent, & Explanation File
 **Spec Version:** BRIEF-1.0  
 **Project:** AppsByClaude  
+**Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
 **Governing Legal Text:** See `/licenses/` directory
@@ -99,3 +108,5 @@ Reviewed by / date:     ____________________________
 * **Gradle wrapper:** `gradlew`, `gradlew.bat` and `gradle/wrapper/gradle-wrapper.jar` are part of Gradle and remain under Gradle's own license (Apache-2.0), whichever track you choose for the rest of the project.
 * **Third-party dependencies:** The Timecard app's npm packages (React Native, Firebase, crypto-js and others) and the Android libraries are installed from their registries, not bundled here; each keeps its own license (MIT, Apache-2.0 or BSD).
 * **Attribution request:** The README's "Accreditation & Usage" section asks for a credit line. That is a courtesy request on top of the license tracks, not an extra license condition.
+* **Third-party trademarks:** References to third-party names and services (including Chick-fil-A / CFA in `Smart Momitor/`, and Firebase, Google, and Apple in `Timecard_App_2-0/`) belong to their respective trademark owners. This project is independent and unaffiliated.
+
